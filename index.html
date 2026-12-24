@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ForgeFlight</title>
+    <script>
+      // Opened without the / at its end (…/fly), the page would look for its own files one folder up
+      if (!/(\/|\.html)$/.test(location.pathname)) document.head.appendChild(Object.assign(document.createElement('base'), { href: location.pathname + '/' }))
+    </script>
+    <script type="module" crossorigin src="./assets/fly-CUVRs0YQ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/layer-forge-labs-CA0k9NdX.js">
+    <link rel="stylesheet" crossorigin href="./assets/fly-CtQhu9k7.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (location.protocol === 'file:') document.getElementById('root').textContent = 'The simulator runs from a web address, not from a folder. README.txt beside this page says how to put it online or try it on this computer.'
+    </script>
+  </body>
+</html>
