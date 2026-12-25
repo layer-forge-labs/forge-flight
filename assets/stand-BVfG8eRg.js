@@ -1,1 +1,0 @@
-import{Ft as e,er as t}from"./spec-BZS42TMR.js";function n(n){let r=e=>{let t=n.model.wheels.filter(t=>t.main===e);return t.length?{x:t[0].at[0],z:Math.min(...t.map(e=>e.at[2]-e.radius))}:null},[i,a]=[r(!0),r(!1)],o=i&&a?Math.atan2(a.z-i.z,a.x-i.x):0;return new e().setFromAxisAngle(new t(1,0,0),-Math.PI/2).multiply(new e().setFromAxisAngle(new t(0,1,0),o))}export{n as t};
